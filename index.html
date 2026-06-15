@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Simply Calculate</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Simply Calculate</h1>
+		<div class="calculator">
+			<div class="displays">
+				<input
+					type="text"
+					class="history-display"
+					id="history-display"
+					readonly
+				/>
+				<input
+					type="text"
+					value="0"
+					class="main-display"
+					id="main-display"
+					readonly
+				/>
+			</div>
+			<div class="buttons">
+				<button
+					style="background-color: red; color: white"
+					onclick="clearAll()"
+				>
+					C
+				</button>
+				<button class="operator" onclick="appendOperator('/')">
+					/
+				</button>
+				<button class="operator" onclick="appendOperator('*')">
+					*
+				</button>
+				<button class="operator" onclick="appendOperator('-')">
+					-
+				</button>
+				<button onclick="appendNumber('7')">7</button>
+				<button onclick="appendNumber('8')">8</button>
+				<button onclick="appendNumber('9')">9</button>
+				<button onclick="appendNumber('4')">4</button>
+				<button onclick="appendNumber('5')">5</button>
+				<button onclick="appendNumber('6')">6</button>
+				<button
+					class="operator"
+					style="grid-column: 4; grid-row: 2 / 4"
+					onclick="appendOperator('+')"
+				>
+					+
+				</button>
+				<button onclick="appendNumber('1')">1</button>
+				<button onclick="appendNumber('2')">2</button>
+				<button onclick="appendNumber('3')">3</button>
+				<button
+					class="operator"
+					id="result-button"
+					style="grid-column: 4 / 5; grid-row: span 2"
+					onclick="getResult()"
+				>
+					=
+				</button>
+				<button onclick="negateNumber()">+/-</button>
+				<button onclick="appendNumber('0')">0</button>
+				<button onclick="appendPeriod()">.</button>
+			</div>
+		</div>
+		<script src="script.js"></script>
+	</body>
+</html>
